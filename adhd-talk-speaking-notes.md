@@ -12,9 +12,12 @@ How to use this: bullets are cues, say them in your own words. Lines in **bold q
 
 - **"Every photo you're looking at has something in common. It was there in all of them, shaping me, and I had no idea. That thing is ADHD."**
 - These pictures span my whole life. Birth, to now, to 50.
+- **"I'm going to tell you something personal. Not because I want you to feel for me. Because I'm the exception in this room, and the exception tells you something about the rule."**
+- **"I nearly didn't do this. Some of you decide what I do next. I'm in about the best position anyone could be in to say it, and I still hesitated."**
 - Quick, honest housekeeping, say it light: **"Before I go further, I'm not a doctor. Nothing here is medical advice. This is just my story."**
 - The promise: **"By the end I'll have joined the dots on these photos. And some of you might recognise your own life in them."**
 - *Then:* "I'm James."
+- **"I'm not asking for anything for myself. I've got what I need."**
 
 [PAUSE]. Let the montage finish before the first content slide.
 
@@ -46,7 +49,11 @@ How to use this: bullets are cues, say them in your own words. Lines in **bold q
 
 - Bridge line, said into the silence (**no slide change**):
 - **"And it made me ask a question I couldn't un-ask. What if it had been there the whole time?"**
-- The decision, on screen and in your own words: **"I decided to explore my own diagnosis."**
+- The decision, on screen and in your own words: **"Nobody at work knew. Including me."**
+
+**Standpoint (spoken only; NOT on the slide)**
+- **"I should say what this is. It's one man's experience. ADHD is recognised later in women and in girls, and the research links that delay to worse outcomes. So if we design around my story alone, we'll design the wrong thing."**
+- Optional light attribution: "there's Cardiff research on this." Say it once and move on.
 
 ---
 
@@ -102,7 +109,7 @@ How to use this: bullets are cues, say them in your own words. Lines in **bold q
 
 *(This is your close now: work-focused and hopeful. Make the ask of the room, then land the final line.)*
 
-- The phrase I dislike: **"ADHD is a superpower."** It hides how hard the daily management is and piles on pressure to over-deliver. I'm not Superman.
+- **"There's a phrase I dislike. Superpower. It sounds kind, but it hides the daily graft and piles on the pressure."** (Cut from the slide; spoken only now.)
 - The ask: people with ADHD shouldn't just be "the alternative view" round the table, wheeled out for a fresh angle, then talked over. **How you speak to us, how you run a meeting: it decides whether we contribute or spend the whole time masking.**
 - Three things, in plain terms (the cards on the slide say the same in fuller form):
   - **Notice before someone has to ask.** Many of us learned to hide the struggle long before we understood it; a quiet, genuine question matters far more than waiting for someone to put their hand up.

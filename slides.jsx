@@ -207,7 +207,7 @@ function S00_Title() {
           }}>
             ADHD was in every one of these photos.
             <br />
-            <span style={{ color: C.accent }}>I just didn't know it yet.</span>
+            <span style={{ color: C.accent }}>I nearly didn't tell you today.</span>
           </h1>
         </div>
         <div data-reveal style={{ ['--reveal-i']: 1, marginTop: 40, display: 'flex', alignItems: 'center', gap: 24, flexWrap: 'wrap' }}>
@@ -222,7 +222,7 @@ function S00_Title() {
             fontSize: 24, fontWeight: 400,
             color: C.inkSoft, letterSpacing: '-0.005em',
           }}>
-            Men's Health Support Circle &ndash; Understanding ADHD
+            Reasonable adjustments &middot; why disclosure is the hard part
           </span>
         </div>
       </div>
@@ -362,6 +362,19 @@ function S01_TwoVersions() {
             &ldquo;Everyone found work easy. It was like they got a manual I never received.&rdquo;
           </span>
         </div>
+
+        {/* Supporting stat, quiet mono line beneath the anchor quote. */}
+        <div data-reveal style={{
+          ['--reveal-i']: 8,
+          marginTop: 20, textAlign: 'center',
+        }}>
+          <Mono style={{
+            fontSize: 20, color: C.accent,
+            letterSpacing: '0.04em', fontWeight: 500,
+          }}>
+            43% of people with a non-visible disability have never told their employer.
+          </Mono>
+        </div>
       </div>
     </Frame>
   );
@@ -429,7 +442,7 @@ function S02_TheWall() {
               color: C.accent, textWrap: 'pretty',
             }}
           >
-            I decided to explore my own diagnosis.
+            Nobody at work knew. Including me.
           </p>
         </div>
 
@@ -581,6 +594,12 @@ function S03_OperatingSystem() {
               Audio clip · 14:24
             </Mono>
           </div>
+          <Mono style={{
+            fontSize: 20, color: C.inkSoft,
+            letterSpacing: '0.02em', fontWeight: 400,
+          }}>
+            "So many of us are pattern recognition people."
+          </Mono>
           <iframe
             data-testid="embed-iframe"
             title="ADHD podcast clip"
@@ -648,8 +667,8 @@ function S04_WhatChanged() {
     },
     {
       n: '02',
-      label: 'Medication',
-      body: `Medication is part of it, and I'm still finding the right balance with my clinician. It isn't a switch that fixes everything. It's one piece of a bigger picture, alongside understanding myself and being honest about what I need.`,
+      label: 'What changed at work',
+      body: `Before, I couldn't follow fast, technical meetings, and I couldn't show people who I actually was. I was avoiding taking anything on, because the thought of one more task felt overbearing. That is the part that changed.`,
     },
     {
       n: '03',
@@ -764,17 +783,17 @@ function S05_GoodSupport() {
     {
       n: '01',
       label: 'Notice before someone has to ask',
-      body: `Many of us learned to hide the struggle long before we understood it. A quiet, genuine question about how someone works best can matter more than waiting for them to ask for help, because often we never will.`,
+      body: `Many of us learned to hide the struggle long before we understood it. A quiet, genuine question about how someone works best can matter more than waiting for them to ask for help, because often we never will. So support has to be offered to everyone, rather than unlocked by a disclosure.`,
     },
     {
       n: '02',
       label: 'Make room for a different mind',
-      body: `A different way of thinking is only an asset if there's space for it. When an idea doesn't fit the usual shape, staying with it for a moment, rather than moving briskly on, is often where the real value is found.`,
+      body: `A different way of thinking is only an asset if there's space for it. When an idea doesn't fit the usual shape, staying with it for a moment, rather than moving briskly on, is often where the real value is found. So a record should describe how someone works, not what they have.`,
     },
     {
       n: '03',
       label: 'Reduce the noise, not the expectations',
-      body: `Clear priorities and fewer interruptions help far more than being told to try harder. The effort was never the thing in short supply, and recognising that is a kindness that costs very little.`,
+      body: `Clear priorities and fewer interruptions help far more than being told to try harder. The effort was never the thing in short supply, and recognising that is a kindness that costs very little. So the person decides who sees it, and it isn't visible in promotion or succession views.`,
     },
   ];
 
@@ -850,7 +869,7 @@ function S05_GoodSupport() {
             color: C.inkSoft, textWrap: 'pretty',
             maxWidth: 1500,
           }}>
-            &ldquo;Superpower&rdquo; sounds kind. But it hides the daily graft and piles on the pressure.
+            Three things I'm asking us to agree.
           </p>
         </div>
 
