@@ -59,7 +59,7 @@ Then open: <http://localhost:8765/ADHD%20Talk%20-%20Late%20Diagnosis.html>
 The `S` key opens a notes overlay anchored to the bottom of the viewport.
 Notes are embedded **verbatim** from `adhd-talk-speaking-notes.md`. All
 bold-quote markers, `[PAUSE]` cues, and the Spotify clip cue
-(`2WwEe8tImYLtlPScYzK5db`, 1:30 → ~14:50) are preserved.
+(`2WwEe8tImYLtlPScYzK5db`, 14:24 → ~14:50) are preserved.
 
 The overlay supports lightweight markdown rendering for the bold-quote and
 italic-cue conventions used in the source notes file: `**bold**`,
@@ -74,9 +74,13 @@ italic-cue conventions used in the source notes file: `**bold**`,
 ## Brand assets
 
 There are none. The London.js version of this deck had partner logos
-(Motorway / Omnea) that are not MIT-licensed; those have been dropped, as
-have the meetup-specific `tweaks-panel.jsx` controls. Everything in this
-repo is original to this talk.
+(Motorway / Omnea) that are not MIT-licensed; those have been dropped.
+The `tweaks-panel.jsx` controls from the London.js deck are still present,
+mounted into `#tweaks-host`: an accent-colour swatch, a cool/warm tone
+toggle, and three motion paces (precise / gentle / instant). Their state
+is persisted between the `EDITMODE-BEGIN` / `EDITMODE-END` markers in the
+entry HTML's inline script. Everything else in this repo is original to
+this talk.
 
 ## Licence
 
