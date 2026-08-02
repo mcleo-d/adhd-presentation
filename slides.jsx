@@ -537,7 +537,7 @@ function S03_OperatingSystem() {
               color: C.inkMute,
               textWrap: 'pretty',
             }}>
-              For years it felt as if I were running on the wrong operating system: overloaded, slow to start, easily knocked off course by anything unexpected. I assumed the machine was faulty. I assumed it was me.
+              I always thought differently. It was never a problem until a senior enterprise role raised the noise and context switching past what I could filter. I assumed everyone had this, and was handling it worse.
             </p>
           </div>
 
@@ -566,7 +566,7 @@ function S03_OperatingSystem() {
               color: C.inkSoft,
               textWrap: 'pretty',
             }}>
-              Same hardware, running differently. I never doubted I was capable. What I couldn't do was operate the way the people around me did, and not knowing why was the frustrating part. Once I understood it, the constant background noise went quiet, and so did the frustration.
+              Same hardware, running differently. I never doubted I was capable. I just couldn't work the way everyone else did, and nobody could tell me why. Understanding it quieted both the noise and the frustration.
             </p>
           </div>
         </div>
@@ -663,12 +663,12 @@ function S04_WhatChanged() {
     {
       n: '01',
       label: 'Understanding',
-      body: `For most of my life I'd assumed the problem was me: that I wasn't trying hard enough. The diagnosis didn't change who I was. It changed the story I'd been telling myself about why things were hard.`,
+      body: `I never thought there was a problem. I've always worked hard. What I hit was a ceiling I couldn't get through, and not knowing why turned into a frustration that felt like real pain. The diagnosis didn't change who I was. It explained what I'd been running into.`,
     },
     {
       n: '02',
       label: 'The work',
-      body: `Before, I couldn't follow fast, technical meetings, and I couldn't show people who I actually was. I was avoiding taking anything on, because the thought of one more task felt overbearing. That is the part that changed.`,
+      body: `In fast, technical meetings I could follow, but I'd lose the thread and zone out, and it got worse over time. I couldn't show people who I actually was. I was avoiding taking anything on, because the thought of one more task felt overbearing. That is the part that changed.`,
     },
     {
       n: '03',
@@ -787,7 +787,7 @@ function S05_GoodSupport() {
     {
       n: '03',
       label: 'Reduce the noise, not the expectations',
-      body: `Clear priorities and fewer interruptions help far more than being told to try harder. The effort was never the thing in short supply, and recognising that is a kindness that costs very little.`,
+      body: `Clear priorities and fewer interruptions help far more than being told to try harder or change. The effort was never the thing in short supply, and recognising that is a kindness that costs very little.`,
     },
   ];
 
@@ -834,6 +834,8 @@ function S05_GoodSupport() {
               </Mono>
               <div style={{
                 marginTop: 16,
+                minHeight: 72, // two lines at fontSize 30 * lineHeight 1.2, so cards with a
+                               // one-line label still align their hairline to the two-line ones
                 fontSize: 30, lineHeight: 1.2,
                 fontWeight: 600, letterSpacing: '-0.02em',
                 color: C.ink,
@@ -863,7 +865,7 @@ function S05_GoodSupport() {
             color: C.inkSoft, textWrap: 'pretty',
             maxWidth: 1500,
           }}>
-            &ldquo;Superpower&rdquo; sounds kind. But it hides the daily graft and piles on the pressure.
+            &ldquo;Superpower&rdquo; sounds kind. But it hides how much work it takes to manage, and it piles on the pressure.
           </p>
         </div>
 
@@ -900,8 +902,18 @@ function S05_GoodSupport() {
 function S06_Resources() {
   const asks = [
     {
+      name: 'A culture of inclusivity and trust',
+      note: 'everyone, everywhere, and not optional. No team and no manager opts out.',
+      url: '',
+    },
+    {
+      name: 'Train managers before launch, not after',
+      note: 'the duty sits with managers, and training is not optional',
+      url: '',
+    },
+    {
       name: 'Universal, not disability-specific',
-      note: 'available to everyone, so having one tells you nothing about anyone',
+      note: "everyone can have one, so it doesn't single anyone out, which makes it safe to use",
       url: '',
     },
     {
@@ -912,16 +924,6 @@ function S06_Resources() {
     {
       name: 'The employee controls who sees it',
       note: 'their choice of manager, never visible in promotion or succession views',
-      url: '',
-    },
-    {
-      name: 'Train managers before launch',
-      note: 'not after; tribunals have treated manager training as part of the duty',
-      url: '',
-    },
-    {
-      name: 'Baseline the gap now',
-      note: 'declared rate against population prevalence, so there is a before',
       url: '',
     },
   ];
