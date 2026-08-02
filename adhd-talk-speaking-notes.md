@@ -30,7 +30,7 @@ How to use this: bullets are cues, say them in your own words. Lines in **bold q
 - **What it actually took:** swimming upstream every day. Hiding the effort from everyone. A relentless effort just to participate.
 - The gap between those two is where the imposter feeling lived.
 - **"Everyone found work easy. It was like they got a manual I never received."** Same room, same task, totally different experience.
-- I didn't have a word for it. So I assumed it was me. A flaw. Something to push through.
+- I didn't have a word for it. So I assumed it was me. Something to push through.
 
 [PAUSE]
 
@@ -71,7 +71,7 @@ How to use this: bullets are cues, say them in your own words. Lines in **bold q
 - The honest flip side: **"Seeing things differently is one thing. Getting other people to see what I see: that's the real work. I'm still learning to bridge that gap."**
 - The reframe (say it plainly, this is the turn). The "Before" panel names what it felt like to run on the wrong system; the "After" line is the moment it changed:
 - **"For 49 years I thought I was lazy, or broken, or just... different. I wasn't any of those. I was running a different operating system. Once I understood that, everything else started to make sense."**
-- Land the supporting line on the slide in your own words: **"Same hardware, running differently. The shame I'd carried went quiet along with the noise."**
+- Land the supporting line on the slide in your own words: **"Same hardware, running differently. The frustration went quiet along with the noise."**
 
 ---
 
@@ -109,7 +109,7 @@ How to use this: bullets are cues, say them in your own words. Lines in **bold q
 
 *(This is your close now: work-focused and hopeful. Make the ask of the room, then land the final line.)*
 
-- **"There's a phrase I dislike. Superpower. It sounds kind, but it hides the daily graft and piles on the pressure."** (Cut from the slide; spoken only now.)
+- **"There's a phrase I dislike. Superpower. It sounds kind, but it hides the daily graft and piles on the pressure."**
 - The ask: people with ADHD shouldn't just be "the alternative view" round the table, wheeled out for a fresh angle, then talked over. **How you speak to us, how you run a meeting: it decides whether we contribute or spend the whole time masking.**
 - Three things, in plain terms (the cards on the slide say the same in fuller form):
   - **Notice before someone has to ask.** Many of us learned to hide the struggle long before we understood it; a quiet, genuine question matters far more than waiting for someone to put their hand up.
@@ -120,16 +120,13 @@ How to use this: bullets are cues, say them in your own words. Lines in **bold q
 
 ---
 
-## SLIDE 6 - If any of this resonated
+## SLIDE 6 - What I'm asking for
 
 *(Resources on screen. Say your last words OVER them; don't read the list aloud.)*
 
-- Restate, plainly: **"Last thing: I'm not a medical professional. This has been my experience, and only mine."**
-- If something here rang a bell, there are places to start. They're on the screen.
-- One honest caveat to say aloud: **"NHS Right to Choose can really cut the wait, but it's England only, and some areas have paused or restricted it. So check the current position before you get your hopes up."**
-- Aviva health scheme is there for anyone on the corporate plan.
-- The charities on screen are run by and for people like us.
-- The closing line on the slide says it for you; you don't need to read it aloud, but if it lands naturally: **"You're not broken. You might just be wired differently. And it's never too late to find out."**
+- **"Don't read the list. Let them read it while you say the last line."**
+- Spoken disclaimer, since it is off the slide: **"I'm not a medical professional. This has been my experience, and only mine."**
+- Note the resources are on screen as a single line; offer to share them afterwards.
 
 ---
 

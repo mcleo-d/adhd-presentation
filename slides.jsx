@@ -205,9 +205,9 @@ function S00_Title() {
             // Soft drop shadow so the type holds against any photo behind it.
             textShadow: '0 2px 24px rgba(0, 0, 0, 0.6)',
           }}>
-            ADHD was in every one of these photos.
+            Finding out was the easy part.
             <br />
-            <span style={{ color: C.accent }}>I nearly didn't tell you today.</span>
+            <span style={{ color: C.accent }}>Telling people was not.</span>
           </h1>
         </div>
         <div data-reveal style={{ ['--reveal-i']: 1, marginTop: 40, display: 'flex', alignItems: 'center', gap: 24, flexWrap: 'wrap' }}>
@@ -222,7 +222,7 @@ function S00_Title() {
             fontSize: 24, fontWeight: 400,
             color: C.inkSoft, letterSpacing: '-0.005em',
           }}>
-            Reasonable adjustments &middot; why disclosure is the hard part
+            Reasonable adjustments &middot; and the trust that has to come first
           </span>
         </div>
       </div>
@@ -285,7 +285,7 @@ function S01_TwoVersions() {
             }}>
               <img
                 src="assets/people-saw.png"
-                alt="Three friends, smiling"
+                alt="Three people at a tech meetup, the speaker on the right"
                 style={{
                   width: '100%', height: '100%',
                   objectFit: 'cover',
@@ -566,7 +566,7 @@ function S03_OperatingSystem() {
               color: C.inkSoft,
               textWrap: 'pretty',
             }}>
-              Same hardware, running differently. When I finally understood that, the constant background noise began to settle, and so did the shame I'd carried for not being able to think the way everyone else seemed to.
+              Same hardware, running differently. I never doubted I was capable. What I couldn't do was operate the way the people around me did, and not knowing why was the frustrating part. Once I understood it, the constant background noise went quiet, and so did the frustration.
             </p>
           </div>
         </div>
@@ -667,7 +667,7 @@ function S04_WhatChanged() {
     },
     {
       n: '02',
-      label: 'What changed at work',
+      label: 'The work',
       body: `Before, I couldn't follow fast, technical meetings, and I couldn't show people who I actually was. I was avoiding taking anything on, because the thought of one more task felt overbearing. That is the part that changed.`,
     },
     {
@@ -748,14 +748,8 @@ function S04_WhatChanged() {
             marginTop: 64,
             paddingTop: 36,
             borderTop: `1px solid ${C.rule}`,
-            display: 'flex', alignItems: 'baseline', gap: 24,
           }}
         >
-          <span style={{
-            width: 8, height: 8, borderRadius: '50%',
-            background: C.accent, flexShrink: 0,
-            transform: 'translateY(-6px)',
-          }} />
           <p style={{
             margin: 0,
             fontSize: 38, lineHeight: 1.25,
@@ -783,17 +777,17 @@ function S05_GoodSupport() {
     {
       n: '01',
       label: 'Notice before someone has to ask',
-      body: `Many of us learned to hide the struggle long before we understood it. A quiet, genuine question about how someone works best can matter more than waiting for them to ask for help, because often we never will. So support has to be offered to everyone, rather than unlocked by a disclosure.`,
+      body: `Many of us learned to hide the struggle long before we understood it. A quiet, genuine question about how someone works best can matter more than waiting for them to ask for help, because often we never will.`,
     },
     {
       n: '02',
       label: 'Make room for a different mind',
-      body: `A different way of thinking is only an asset if there's space for it. When an idea doesn't fit the usual shape, staying with it for a moment, rather than moving briskly on, is often where the real value is found. So a record should describe how someone works, not what they have.`,
+      body: `A different way of thinking is only an asset if there's space for it. When an idea doesn't fit the usual shape, staying with it for a moment, rather than moving briskly on, is often where the real value is found.`,
     },
     {
       n: '03',
       label: 'Reduce the noise, not the expectations',
-      body: `Clear priorities and fewer interruptions help far more than being told to try harder. The effort was never the thing in short supply, and recognising that is a kindness that costs very little. So the person decides who sees it, and it isn't visible in promotion or succession views.`,
+      body: `Clear priorities and fewer interruptions help far more than being told to try harder. The effort was never the thing in short supply, and recognising that is a kindness that costs very little.`,
     },
   ];
 
@@ -869,7 +863,7 @@ function S05_GoodSupport() {
             color: C.inkSoft, textWrap: 'pretty',
             maxWidth: 1500,
           }}>
-            Three things I'm asking us to agree.
+            &ldquo;Superpower&rdquo; sounds kind. But it hides the daily graft and piles on the pressure.
           </p>
         </div>
 
@@ -881,14 +875,8 @@ function S05_GoodSupport() {
             marginTop: 28,
             paddingTop: 28,
             borderTop: `1px solid ${C.rule}`,
-            display: 'flex', alignItems: 'baseline', gap: 24,
           }}
         >
-          <span style={{
-            width: 8, height: 8, borderRadius: '50%',
-            background: C.accent, flexShrink: 0,
-            transform: 'translateY(-6px)',
-          }} />
           <p style={{
             margin: 0,
             fontSize: 44, lineHeight: 1.2,
@@ -905,37 +893,36 @@ function S05_GoodSupport() {
 }
 
 // =============================================================================
-// S06 — If any of this resonated
-// Friendly disclaimer + clear resources list + human closing line in the accent.
-// NHS Right to Choose carries NO URL (the previous adhduk.co.uk attribution
-// was wrong — that's ADHD UK's own site).
+// S06 — What I'm asking for (landing slide)
+// Legal grounding up top, five concrete asks in the numbered row list, closing
+// accent line, small mono footer carrying the resource signposts.
 // =============================================================================
 function S06_Resources() {
-  const resources = [
+  const asks = [
     {
-      name: 'NHS Right to Choose',
-      note: 'England only: ask your GP / check availability',
+      name: 'Universal, not disability-specific',
+      note: 'available to everyone, so having one tells you nothing about anyone',
       url: '',
     },
     {
-      name: 'Aviva health scheme',
-      note: 'for those on the corporate plan',
+      name: 'Needs, not conditions',
+      note: 'it describes how a person works, not what they have',
       url: '',
     },
     {
-      name: 'ADHD UK',
-      note: '',
-      url: 'adhduk.co.uk',
+      name: 'The employee controls who sees it',
+      note: 'their choice of manager, never visible in promotion or succession views',
+      url: '',
     },
     {
-      name: 'ADHDadultUK',
-      note: '',
-      url: 'adhdadult.uk',
+      name: 'Train managers before launch',
+      note: 'not after; tribunals have treated manager training as part of the duty',
+      url: '',
     },
     {
-      name: 'AADD-UK',
-      note: '',
-      url: 'aadduk.org',
+      name: 'Baseline the gap now',
+      note: 'declared rate against population prevalence, so there is a before',
+      url: '',
     },
   ];
 
@@ -947,24 +934,22 @@ function S06_Resources() {
         top: 180, bottom: SPACE.padBottom,
         display: 'flex', flexDirection: 'column',
       }}>
-        {/* Friendly disclaimer — top, soft. */}
+        {/* Top soft block — the legal grounding, replaces the disclaimer. */}
         <div data-reveal style={{
           ['--reveal-i']: 0,
           paddingBottom: 24,
           borderBottom: `1px solid ${C.rule}`,
-          display: 'flex', alignItems: 'center', gap: 16,
         }}>
-          <span style={{
-            width: 8, height: 8, borderRadius: '50%',
-            background: C.accent, flexShrink: 0,
-          }} />
-          <span style={{
+          <p style={{
+            margin: 0,
             fontSize: 26, lineHeight: 1.4,
             color: C.inkSoft,
             textWrap: 'pretty',
           }}>
-            I'm not a medical professional. This is my own experience only.
-          </span>
+            Reasonable adjustments are a legal right under the Equality Act 2010.
+            <br />
+            Nobody needs a diagnosis to ask for one.
+          </p>
         </div>
 
         <h2 data-reveal style={{
@@ -974,14 +959,14 @@ function S06_Resources() {
           fontWeight: 600, letterSpacing: '-0.03em',
           color: C.ink,
         }}>
-          If any of this resonated.
+          What I'm asking for.
         </h2>
 
         <div style={{
           marginTop: 44,
           display: 'flex', flexDirection: 'column',
         }}>
-          {resources.map(({ name, note, url }, i) => (
+          {asks.map(({ name, note, url }, i) => (
             <div
               key={name}
               data-reveal
@@ -991,7 +976,7 @@ function S06_Resources() {
                 gridTemplateColumns: '44px 1fr auto',
                 alignItems: 'baseline',
                 gap: 28,
-                padding: '20px 0',
+                padding: '12px 0',
                 borderTop: i === 0 ? `1px solid ${C.ruleStrong}` : 'none',
                 borderBottom: `1px solid ${C.ruleStrong}`,
               }}
@@ -1030,25 +1015,32 @@ function S06_Resources() {
           ))}
         </div>
 
-        {/* Human closing line in the accent. */}
+        {/* Closing line in the accent. */}
         <div data-reveal style={{
           ['--reveal-i']: 8,
           marginTop: 40,
-          display: 'flex', alignItems: 'baseline', gap: 24,
         }}>
-          <span style={{
-            width: 8, height: 8, borderRadius: '50%',
-            background: C.accent, flexShrink: 0,
-            transform: 'translateY(-6px)',
-          }} />
           <p style={{
             margin: 0,
             fontSize: 32, lineHeight: 1.3,
             fontWeight: 500, letterSpacing: '-0.015em',
             color: C.accent, textWrap: 'balance',
           }}>
-            &ldquo;You're not broken. You might just be wired differently. And it's never too late to find out.&rdquo;
+            Nobody should have to disclose to be trusted. Build it for everyone, and the people who need it most will finally use it.
           </p>
+        </div>
+
+        {/* Small mono footer — keeps the signposts on screen. */}
+        <div data-reveal style={{
+          ['--reveal-i']: 9,
+          marginTop: 20,
+        }}>
+          <Mono style={{
+            fontSize: 20, color: C.inkSoft,
+            letterSpacing: '0.06em',
+          }}>
+            ADHD UK &middot; ADHDadultUK &middot; AADD-UK &middot; NHS Right to Choose (England) &middot; ACAS
+          </Mono>
         </div>
       </div>
     </Frame>
