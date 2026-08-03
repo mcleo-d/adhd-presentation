@@ -673,7 +673,7 @@ function S04_WhatChanged() {
     {
       n: '03',
       label: 'The difference',
-      body: `What changed most was the noise. For years there was a constant background hum I could never name. As it settled, I could finally think clearly, and began to make sense of why so much had felt so hard for so long.`,
+      body: `What changed most was the noise. There was a constant background hum I could never name, and it got louder the more senior I got. As it settled, I could finally think clearly.`,
     },
   ];
 
