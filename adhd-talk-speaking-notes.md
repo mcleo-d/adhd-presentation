@@ -12,9 +12,12 @@ How to use this: bullets are cues, say them in your own words. Lines in **bold q
 
 - **"Every photo you're looking at has something in common. It was there in all of them, shaping me, and I had no idea. That thing is ADHD."**
 - These pictures span my whole life. Birth, to now, to 50.
+- **"I'm going to tell you something personal. Not because I want you to feel for me. Because I'm the exception in this room, and the exception tells you something about the rule."**
+- **"I nearly didn't do this. Some of you decide what I do next. I'm in about the best position anyone could be in to say it, and I still hesitated."**
 - Quick, honest housekeeping, say it light: **"Before I go further, I'm not a doctor. Nothing here is medical advice. This is just my story."**
 - The promise: **"By the end I'll have joined the dots on these photos. And some of you might recognise your own life in them."**
 - *Then:* "I'm James."
+- **"I'm not asking for anything for myself. I've got what I need."**
 
 [PAUSE]. Let the montage finish before the first content slide.
 
@@ -27,7 +30,7 @@ How to use this: bullets are cues, say them in your own words. Lines in **bold q
 - **What it actually took:** swimming upstream every day. Hiding the effort from everyone. A relentless effort just to participate.
 - The gap between those two is where the imposter feeling lived.
 - **"Everyone found work easy. It was like they got a manual I never received."** Same room, same task, totally different experience.
-- I didn't have a word for it. So I assumed it was me. A flaw. Something to push through.
+- I didn't have a word for it. So I assumed it was me. Something to push through.
 
 [PAUSE]
 
@@ -46,7 +49,11 @@ How to use this: bullets are cues, say them in your own words. Lines in **bold q
 
 - Bridge line, said into the silence (**no slide change**):
 - **"And it made me ask a question I couldn't un-ask. What if it had been there the whole time?"**
-- The decision, on screen and in your own words: **"I decided to explore my own diagnosis."**
+- The decision, on screen and in your own words: **"Nobody at work knew. Including me."**
+
+**Standpoint (spoken only; NOT on the slide)**
+- **"I should say what this is. It's one man's experience. ADHD is recognised later in women and in girls, and the research links that delay to worse outcomes. So if we design around my story alone, we'll design the wrong thing."**
+- Optional light attribution: "there's Cardiff research on this." Say it once and move on.
 
 ---
 
@@ -62,9 +69,9 @@ How to use this: bullets are cues, say them in your own words. Lines in **bold q
 
 - Pick it up: that's been my whole career. Built around things I'm genuinely interested in. Solving problems in ways that don't always look conventional.
 - The honest flip side: **"Seeing things differently is one thing. Getting other people to see what I see: that's the real work. I'm still learning to bridge that gap."**
-- The reframe (say it plainly, this is the turn). The "Before" panel names what it felt like to run on the wrong system; the "After" line is the moment it changed:
+- The reframe (say it plainly, this is the turn). The "Before" panel names a senior role turning the volume up in his mid-forties, and assuming everyone else was dealing with the same thing; the "After" line is the moment it changed:
 - **"For 49 years I thought I was lazy, or broken, or just... different. I wasn't any of those. I was running a different operating system. Once I understood that, everything else started to make sense."**
-- Land the supporting line on the slide in your own words: **"Same hardware, running differently. The shame I'd carried went quiet along with the noise."**
+- Land the supporting line on the slide in your own words: **"Same hardware, running differently. Understanding it quieted both the noise and the frustration."**
 
 ---
 
@@ -73,11 +80,11 @@ How to use this: bullets are cues, say them in your own words. Lines in **bold q
 *(Three legs: understanding, medication, the difference. Watch your clock here; if you overrun, trim the hyperfocus detail. The climax has moved off this slide; this one is the personal payoff.)*
 
 **Understanding (the biggest one)**
-- The relief wasn't "now I'm fixed." It was: it had a name, and it was never a character flaw. The slide says it in fuller form: the diagnosis didn't change who I was, it changed the story I'd been telling myself about why things were hard.
+- The relief wasn't "now I'm fixed." It was: I'd never thought there was a problem, and I've always worked hard. What I hit was a ceiling I couldn't get through. The diagnosis didn't change who I was. It explained what I'd been running into.
 
 **The work story (the concrete bit)**
 - Before, in meetings: technically demanding, context switching fast, and I was brand new to the place.
-- **"I couldn't follow. I couldn't show people who I actually was. And I knew something was wrong; I just thought it was my age. It wasn't. It was ADHD I'd carried my whole life."**
+- **"I could follow the meetings. But I'd lose the thread, zone out, and it got worse over time. I couldn't show people who I actually was."**
 - The everyday cost (say this slowly, it'll land): **"I was avoiding taking anything on. Staying on top of what was already in front of me was enough. The thought of one more task, however small, felt overbearing."**
 
 [PAUSE]
@@ -102,27 +109,25 @@ How to use this: bullets are cues, say them in your own words. Lines in **bold q
 
 *(This is your close now: work-focused and hopeful. Make the ask of the room, then land the final line.)*
 
-- The phrase I dislike: **"ADHD is a superpower."** It hides how hard the daily management is and piles on pressure to over-deliver. I'm not Superman.
+- **"There's a phrase I dislike. Superpower. It sounds kind, but it hides how much work it takes to manage, and it piles on the pressure."**
 - The ask: people with ADHD shouldn't just be "the alternative view" round the table, wheeled out for a fresh angle, then talked over. **How you speak to us, how you run a meeting: it decides whether we contribute or spend the whole time masking.**
 - Three things, in plain terms (the cards on the slide say the same in fuller form):
   - **Notice before someone has to ask.** Many of us learned to hide the struggle long before we understood it; a quiet, genuine question matters far more than waiting for someone to put their hand up.
   - **Make room for a different mind.** When an idea doesn't fit the usual shape, stay with it for a moment rather than moving briskly on. That's often where the real value is.
-  - **Reduce the noise, not the expectations.** Clear priorities and fewer interruptions help far more than being told to try harder. Effort was never the thing in short supply.
+  - **Reduce the noise, not the expectations.** Clear priorities and fewer interruptions help far more than being told to try harder or change. Effort was never the thing in short supply. *("Or change" is doing real work here: it names what is actually being asked when someone says just try harder. That is masking, and it is not sustainable.)*
 - Final line, say it to the room then stop: **"If you've spent your life feeling one step out of sync, you're not broken. You might just be wired differently. And it's never too late to find that out."**
 - [PAUSE]. Then: "Thank you. I'd love to take any questions."
 
 ---
 
-## SLIDE 6 - If any of this resonated
+## SLIDE 6 - What I'm asking for
 
 *(Resources on screen. Say your last words OVER them; don't read the list aloud.)*
 
-- Restate, plainly: **"Last thing: I'm not a medical professional. This has been my experience, and only mine."**
-- If something here rang a bell, there are places to start. They're on the screen.
-- One honest caveat to say aloud: **"NHS Right to Choose can really cut the wait, but it's England only, and some areas have paused or restricted it. So check the current position before you get your hopes up."**
-- Aviva health scheme is there for anyone on the corporate plan.
-- The charities on screen are run by and for people like us.
-- The closing line on the slide says it for you; you don't need to read it aloud, but if it lands naturally: **"You're not broken. You might just be wired differently. And it's never too late to find out."**
+- **"Don't read the list. Let them read it while you say the last line."**
+- Spoken disclaimer, since it is off the slide: **"I'm not a medical professional. This has been my experience, and only mine."**
+- Note the resources are on screen as a single line; offer to share them afterwards.
+- **"One more thing worth doing, and it isn't on the slide. Baseline the gap now, declared rate against population prevalence, so there is a before."**
 
 ---
 
